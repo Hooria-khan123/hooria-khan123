@@ -1,6 +1,6 @@
 ## 👋 Hi, I'm Hooria Khan
 
-**Software Engineering Student || Full-Stack Developer || Cybersecurity Enthusiast**
+**Software Engineering Student || Full-Stack Developer || Cybersecurity & AI  Enthusiast**
 
 I’m a Software Engineering student passionate about building modern web applications and exploring cybersecurity. I’m currently working with the **MERN Stack, JavaScript, TypeScript, React, Next.js, Node.js, and PostgreSQL**, while continuously improving my software engineering and problem-solving skills.
 
